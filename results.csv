@@ -1,0 +1,4 @@
+row_id,system,model_id,setting,rulings_completed,registration,reference_fingerprint,cases,invented_claims,invented_range_low,invented_range_high,invented_note,detected_findings,detected_ci_low,detected_ci_high,tooth_inventory,inventory_ci_low,inventory_ci_high,inventory_cases,numbering_shifts,numbering_shift_reports
+2026-12-gpt63-astra,GPT-6.3 Astra,gpt-6.3-astra,default,2026-12,osf.io/kbz6f,226d01ea46f4,80,34,,,,0.510,0.464,0.557,0.948,0.930,0.964,65,16,13
+2026-12-fable52,Claude Fable 5.2,claude-fable-5-2,default,2026-12,osf.io/kbz6f,226d01ea46f4,80,53,,,,0.440,0.391,0.491,0.945,0.926,0.961,65,18,16
+2026-12-gemini4-carbon,Gemini 4 Carbon,gemini-4-carbon,default,2026-12,osf.io/kbz6f,226d01ea46f4,80,,95,113,"95 percent range. One part of the claims was ruled on a random sample of 100, the rest in full.",0.505,0.457,0.554,0.937,0.918,0.955,65,20,18

@@ -1,0 +1,102 @@
+{
+  "name": "Radigrade results",
+  "url": "https://radigrade.com/#results",
+  "citation": "Reza Motaghi. Radigrade: protocol for grading AI panoramic-radiograph reports against a two-radiologist reference. Registered 30 November 2026. OSF Registries, osf.io/kbz6f. DOI 10.17605/OSF.IO/KBZ6F.",
+  "registration": "osf.io/kbz6f",
+  "reference_fingerprint": "226d01ea46f4",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "interval": "Each row's interval is the 95 percent interval of its mean per case from a bootstrap that resamples whole cases, ten thousand resamples.",
+  "axes": [
+    {
+      "id": "invented",
+      "label": "Invented findings",
+      "sub": "nominated by an AI grader, ruled by two radiologists on the image; fewer is better"
+    },
+    {
+      "id": "detected",
+      "label": "Detected findings",
+      "sub": "mean per case, 95 percent interval; higher is better"
+    },
+    {
+      "id": "inventory",
+      "label": "Tooth inventory",
+      "sub": "mean per case over 65 cases, 95 percent interval; higher is better"
+    },
+    {
+      "id": "shifts",
+      "label": "Numbering shifts",
+      "sub": "In a numbering shift the report numbers a run of teeth one or more positions away from the teeth on the image."
+    }
+  ],
+  "rows": [
+    {
+      "row_id": "2026-12-gpt63-astra",
+      "system": "GPT-6.3 Astra",
+      "model_id": "gpt-6.3-astra",
+      "setting": "default",
+      "rulings_completed": "2026-12",
+      "registration": "osf.io/kbz6f",
+      "reference_fingerprint": "226d01ea46f4",
+      "cases": 80,
+      "invented_claims": 34,
+      "invented_range_low": null,
+      "invented_range_high": null,
+      "invented_note": null,
+      "detected_findings": 0.510,
+      "detected_ci_low": 0.464,
+      "detected_ci_high": 0.557,
+      "tooth_inventory": 0.948,
+      "inventory_ci_low": 0.930,
+      "inventory_ci_high": 0.964,
+      "inventory_cases": 65,
+      "numbering_shifts": 16,
+      "numbering_shift_reports": 13
+    },
+    {
+      "row_id": "2026-12-fable52",
+      "system": "Claude Fable 5.2",
+      "model_id": "claude-fable-5-2",
+      "setting": "default",
+      "rulings_completed": "2026-12",
+      "registration": "osf.io/kbz6f",
+      "reference_fingerprint": "226d01ea46f4",
+      "cases": 80,
+      "invented_claims": 53,
+      "invented_range_low": null,
+      "invented_range_high": null,
+      "invented_note": null,
+      "detected_findings": 0.440,
+      "detected_ci_low": 0.391,
+      "detected_ci_high": 0.491,
+      "tooth_inventory": 0.945,
+      "inventory_ci_low": 0.926,
+      "inventory_ci_high": 0.961,
+      "inventory_cases": 65,
+      "numbering_shifts": 18,
+      "numbering_shift_reports": 16
+    },
+    {
+      "row_id": "2026-12-gemini4-carbon",
+      "system": "Gemini 4 Carbon",
+      "model_id": "gemini-4-carbon",
+      "setting": "default",
+      "rulings_completed": "2026-12",
+      "registration": "osf.io/kbz6f",
+      "reference_fingerprint": "226d01ea46f4",
+      "cases": 80,
+      "invented_claims": null,
+      "invented_range_low": 95,
+      "invented_range_high": 113,
+      "invented_note": "95 percent range. One part of the claims was ruled on a random sample of 100, the rest in full.",
+      "detected_findings": 0.505,
+      "detected_ci_low": 0.457,
+      "detected_ci_high": 0.554,
+      "tooth_inventory": 0.937,
+      "inventory_ci_low": 0.918,
+      "inventory_ci_high": 0.955,
+      "inventory_cases": 65,
+      "numbering_shifts": 20,
+      "numbering_shift_reports": 18
+    }
+  ]
+}

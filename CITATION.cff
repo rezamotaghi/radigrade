@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite the registered protocol by its registration, osf.io/kbz6f."
+title: "Radigrade: a benchmark for AI-written reports on dental panoramic radiographs"
+type: dataset
+authors:
+  - family-names: Motaghi
+    given-names: Reza
+    orcid: "https://orcid.org/0009-0005-3194-1879"
+url: "https://radigrade.com/"
+license: CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "Radigrade: protocol for grading AI panoramic-radiograph reports against a two-radiologist reference"
+  authors:
+    - family-names: Motaghi
+      given-names: Reza
+      orcid: "https://orcid.org/0009-0005-3194-1879"
+  year: 2026
+  month: 11
+  publisher:
+    name: "OSF Registries"
+  doi: "10.17605/OSF.IO/KBZ6F"
+  url: "https://osf.io/kbz6f"
+  notes: "Registered 30 November 2026"

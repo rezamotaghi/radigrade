@@ -1,0 +1,38 @@
+# Radigrade: a benchmark for AI-written reports on dental panoramic radiographs
+
+> GPT-6.3 Astra: 34 invented findings in 80 reports, detected findings 0.510. Claude Fable 5.2: 53 invented findings, detected findings 0.440. Gemini 4 Carbon: 95 to 113 invented findings (95 percent range), detected findings 0.505. An AI grader nominates claims; two board-certified oral and maxillofacial radiologists rule the invented findings on the image.
+
+Registration: osf.io/kbz6f, registered 30 November 2026. Page date 2027-01-01.
+
+Author: Reza Motaghi, DDS, MSc. Board-certified specialist in oral and maxillofacial radiology. ORCID https://orcid.org/0009-0005-3194-1879.
+
+## Sections
+
+- [What the grade is](https://radigrade.com/#what)
+- [The axes in plain words](https://radigrade.com/#axes)
+- [Results](https://radigrade.com/#results)
+- [The registered protocol](https://radigrade.com/#protocol)
+- [How to cite](https://radigrade.com/#cite)
+- [Author and credentials](https://radigrade.com/#author)
+- [Contact, imprint and privacy](https://radigrade.com/#contact)
+
+## Results
+
+80 sealed cases. An AI grader nominates claims; two radiologists rule the invented findings on the image.
+
+- GPT-6.3 Astra: 34 invented findings; detected findings 0.510 (0.464 to 0.557); tooth inventory 0.948 (0.930 to 0.964, 65 cases); numbering shifts 16 in 13 of 80 reports. Ruled December 2026.
+- Claude Fable 5.2: 53 invented findings; detected findings 0.440 (0.391 to 0.491); tooth inventory 0.945 (0.926 to 0.961, 65 cases); numbering shifts 18 in 16 of 80 reports. Ruled December 2026.
+- Gemini 4 Carbon: 95 to 113 invented findings (95 percent range; one part of the claims was ruled on a random sample of 100, the rest in full); detected findings 0.505 (0.457 to 0.554); tooth inventory 0.937 (0.918 to 0.955, 65 cases); numbering shifts 20 in 18 of 80 reports. Ruled December 2026.
+
+An invented finding is a claim the two radiologists rule invented: what it states is not what the image shows. No blended score and no rank exist.
+
+## Data
+
+- [Results, CSV](https://radigrade.com/results.csv)
+- [Results, JSON](https://radigrade.com/results.json): the same rows.
+
+## Citation and licence
+
+Cite as: Reza Motaghi. Radigrade: protocol for grading AI panoramic-radiograph reports against a two-radiologist reference. Registered 30 November 2026. OSF Registries, osf.io/kbz6f. DOI 10.17605/OSF.IO/KBZ6F.
+
+Licence: the page text and the results files are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
